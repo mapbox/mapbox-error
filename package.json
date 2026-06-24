@@ -3,7 +3,7 @@
   "description": "Error middleware for express apps",
   "author": "Mapbox (https://www.mapbox.com)",
   "license": "ISC",
-  "version": "5.0.0",
+  "version": "5.0.1",
   "main": "./dist/index.js",
   "scripts": {
     "build": "tsc -p .",
@@ -31,5 +31,8 @@
   },
   "engines": {
     "node": ">=20"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
